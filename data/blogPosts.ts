@@ -90,6 +90,8 @@ Send us a few photos of the floor as it is now, and tell us what you plan to lay
         category: "Guides",
         relatedSuburbs: ["springwood", "shailer-park", "carina", "manly"],
         content: `
+**Short answer: yes, hybrid flooring can go over tiles if the tiles are firmly bonded, flat to the manufacturer's tolerance, free of lippage, and the extra height clears your doors. If any of those fail, the tiles need to come up and the slab needs grinding and levelling first.**
+
 It is one of the most common questions we get: can the new hybrid floor go straight over the old tiles? Sometimes it can, and it saves a day of mess and the cost of uplift. Often it cannot, and laying over tiles that are not right is one of the most reliable ways to wreck a new hybrid floor. Here is how we decide.
 
 ## When hybrid can go over tiles
