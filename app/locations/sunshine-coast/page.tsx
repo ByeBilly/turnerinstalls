@@ -6,8 +6,8 @@ const ogTitle = "Floor Preparation Sunshine Coast";
 const ogDescription = "Floor preparation on the Sunshine Coast: uplift, adhesive removal, concrete grinding and floor re-levelling before new flooring, with the install done by the same crew.";
 
 export const metadata: Metadata = buildPageMetadata({
-    title: "Floor Preparation Sunshine Coast: Levelling & Grinding",
-    description: "Floor preparation on the Sunshine Coast: uplift, adhesive removal, concrete grinding and floor re-levelling, then your new floor laid by the same crew.",
+    title: "Floor Prep & Levelling Sunshine Coast",
+    description: "Turner Installs prepares Sunshine Coast floors with tile uplift, adhesive removal, concrete grinding and levelling. Get one quote for floor prep and installation.",
     path: "/locations/sunshine-coast",
     ogTitle,
     ogSubtitle: ogDescription,

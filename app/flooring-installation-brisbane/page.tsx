@@ -14,8 +14,8 @@ const ogDescription = "Flooring installation in Brisbane with the floor prep inc
 const ogImage = { url: "/installspics/finished/finished-timber-floor-display.jpg", width: 1200, height: 630, alt: "Turner Installs finished timber flooring, Brisbane" };
 
 export const metadata: Metadata = buildPageMetadata({
-    title: "Flooring Installation Brisbane, Floor Prep Included",
-    description: ogDescription,
+    title: "Flooring Installation Brisbane",
+    description: "Turner Installs installs timber, hybrid, vinyl plank and laminate flooring across Brisbane. Get one quote for old floor removal, subfloor prep and installation.",
     path: "/flooring-installation-brisbane",
     ogTitle,
     ogSubtitle: ogDescription,

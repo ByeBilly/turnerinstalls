@@ -399,7 +399,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Mount Gravatt's mix of established family homes, units, and shopping precinct creates diverse flooring needs. Many properties feature concrete slabs, timber subfloors, and renovation projects. We're experienced with slab preparation, subfloor repair, and delivering finishes that suit the area's housing.",
         whyChooseLocal: "We service Mount Gravatt from our Oxley base. Fast site visits, high-end finish, and experience with Brisbane southside housing.",
         ctaText: "If you're in Mount Gravatt and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["carindale", "springwood", "jindalee"],
+        nearbySuburbs: ["south-brisbane", "east-brisbane", "norman-park", "holland-park-west", "holland-park", "tarragindi"],
     },
     {
         name: "Carindale",
@@ -411,7 +411,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Carindale's established family homes and proximity to Westfield Carindale create demand for quality flooring. Many properties feature extensions, kitchen renovations, and whole-home upgrades. We're experienced with subfloor preparation, tile removal, and delivering finishes that suit family homes.",
         whyChooseLocal: "We service Carindale from our Oxley base. Fast site visits, high-end finish, and experience with east Brisbane housing.",
         ctaText: "If you're in Carindale and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["mount-gravatt", "bulimba", "jindalee"],
+        nearbySuburbs: ["carina-heights", "carina", "camp-hill", "seven-hills", "cannon-hill", "holland-park"],
     },
     {
         name: "Springwood",
@@ -423,7 +423,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Springwood's family homes and commercial precinct create demand for quality flooring. Most homes here sit on concrete slabs, and a lot of the work is tiles or carpet coming out and hybrid or vinyl going in. That means tile adhesive ground off, high spots taken down and low spots self-levelled before the new floor goes down, which we do ourselves as part of the install.",
         whyChooseLocal: "One of our crew leaders is based in Eagleby, so Springwood and the surrounding Logan suburbs (Daisy Hill, Shailer Park, Loganholme, Underwood) are close to home. Floor prep and installation quoted together, with fast site visits.",
         ctaText: "If you're in Springwood and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["daisy-hill", "mount-gravatt", "carindale"],
+        nearbySuburbs: ["daisy-hill", "mount-gravatt", "chandler", "holland-park-west", "holland-park", "carindale"],
     },
     {
         name: "Daisy Hill",
@@ -435,7 +435,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Daisy Hill's leafy family homes and proximity to Daisy Hill Conservation Park create demand for quality flooring. Many properties are on concrete slabs with extensions, where old and new slab meet at a lip or a slope. We grind those joins, level the low spots and lay the new floor across both in one continuous run.",
         whyChooseLocal: "One of our crew leaders is based in Eagleby, so Daisy Hill, Springwood, Shailer Park and the rest of Logan are close to home. Floor prep and installation quoted together, with fast site visits.",
         ctaText: "If you're in Daisy Hill and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["springwood", "mount-gravatt", "carindale"],
+        nearbySuburbs: ["springwood", "mount-gravatt", "chandler", "holland-park-west", "carindale", "gumdale"],
     },
     {
         name: "Bardon",
@@ -533,7 +533,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "North Lakes' new estates often have slab defects at handover. We grind humps, flood-fill low spots, and ensure floors meet warranty specs. We're experienced with new build rectification and delivering mirror-flat surfaces for modern flooring.",
         whyChooseLocal: "We service North Lakes from our Oxley base. Expertise in new build slab rectification and warranty compliance.",
         ctaText: "If you're in North Lakes and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["narangba", "springfield", "redbank-plains", "oxley"],
+        nearbySuburbs: ["narangba", "bridgeman-downs", "mcdowall", "wavell-heights", "kedron", "kalinga"],
     },
     {
         name: "Narangba",
@@ -545,7 +545,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Narangba's mix of established family homes and newer estates creates demand for quality flooring. Many properties feature concrete slabs, extensions, and renovation projects. We're experienced with slab preparation, tile removal, and delivering finishes that suit Moreton Bay housing.",
         whyChooseLocal: "Our Oxley base gives us easy highway access—Narangba is a straightforward drive. We've done jobs in the area and know the route. Fast site visits, competitive pricing, and the same quality finish we deliver everywhere.",
         ctaText: "If you're in Narangba and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["north-lakes", "springfield", "oxley"],
+        nearbySuburbs: ["north-lakes", "bridgeman-downs", "mcdowall", "wavell-heights", "kedron", "gaythorne"],
     },
     // TOP 80 WEALTHIEST BRISBANE SUBURBS (Microburbs affluence ranking)
     {
@@ -558,7 +558,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Brookfield's acreage homes are almost entirely separate houses on generous blocks, often with larger floor areas and outbuildings than typical suburban jobs. Timber subfloors on older acreage homes need proper stabilisation, and we plan access and material logistics around the semi-rural setting.",
         whyChooseLocal: "We're set up for the acreage-scale jobs and longer driveways common in Brookfield, with practical access via the Centenary Highway from Oxley.",
         ctaText: "If you're in Brookfield and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["kenmore-hills", "pullenvale", "kenmore", "chapel-hill", "pinjarra-hills", "upper-brookfield"],
     },
     {
         name: "Pullenvale",
@@ -570,7 +570,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Pullenvale's acreage properties mean larger floor areas and often longer site access than a standard suburban job, with older homes needing the same thorough timber subfloor check before a new floor is installed.",
         whyChooseLocal: "We plan for the acreage scale of Pullenvale jobs and reach the area efficiently via the Centenary Highway from Oxley.",
         ctaText: "If you're in Pullenvale and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["pinjarra-hills", "brookfield", "westlake", "jindalee", "kenmore", "kenmore-hills"],
     },
     {
         name: "Hawthorne",
@@ -582,7 +582,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Hawthorne's tree-lined streets are built on traditional Queenslander homes, many close to the river, which means we check moisture and subfloor condition carefully before recommending a levelling or timber-repair plan.",
         whyChooseLocal: "We reach Hawthorne easily via the Gateway corridor and understand the riverside moisture considerations that come with this suburb's traditional Queenslander stock.",
         ctaText: "If you're in Hawthorne and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["balmoral", "morningside", "bulimba", "new-farm", "teneriffe", "norman-park"],
     },
     {
         name: "Balmoral",
@@ -594,7 +594,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Balmoral's heritage homes along the river call for careful subfloor and moisture assessment before any new floor goes down, particularly in properties closer to the water where humidity and drainage matter more.",
         whyChooseLocal: "We bring the same moisture-aware preparation approach to Balmoral's riverside heritage homes that protects the investment in premium timber or hybrid flooring.",
         ctaText: "If you're in Balmoral and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["hawthorne", "morningside", "bulimba", "teneriffe", "hamilton", "new-farm"],
     },
     {
         name: "Hamilton",
@@ -606,7 +606,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Hamilton has a heavier mix of apartment living than most inner-north suburbs, so a good share of our work here is concrete slab preparation for units rather than timber subfloor repair. Body corporate acoustic requirements and clean, dust-controlled site work matter in multi-residential buildings, and that's exactly how we run a Hamilton job.",
         whyChooseLocal: "Our Oxley base gives us quick access into Hamilton via the Gateway corridor. We're used to apartment building logistics — lift bookings, loading docks, and keeping common areas clean — alongside standard house installs.",
         ctaText: "If you're in Hamilton and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["ascot", "breakfast-creek", "bulimba", "newstead", "balmoral", "clayfield"],
     },
     {
         name: "Ascot",
@@ -618,7 +618,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Ascot's homes sit high off the ground on timber stumps, with ornate fretwork and generous blocks typical of Brisbane's blue-chip inner suburbs near the racecourse. That elevation means subfloor ventilation and joist condition need checking before any new floor goes down, especially in older sections of the suburb where the original timber has had a century to move.",
         whyChooseLocal: "We service Ascot from our Oxley base with the highway access to get there fast for a measure or a quote. Elevated Queenslander subfloors are common ground for us — we know what to look for before committing to a levelling or install plan.",
         ctaText: "If you're in Ascot and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["hamilton", "clayfield", "breakfast-creek", "hendra", "wooloowin", "newstead"],
     },
     {
         name: "Wilston",
@@ -630,7 +630,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Wilston's homes cluster around Kedron Brook Road and the Wilston Village shopping strip, with a strong run of character housing typical of this part of Brisbane's inner-north corridor. We prepare and level both original timber subfloors and the concrete slabs found in newer infill homes.",
         whyChooseLocal: "Our Oxley base keeps travel time to Wilston short. We know the character housing stock around Wilston Village and prepare subfloors to suit, whether that's stabilising old timber or levelling a slab.",
         ctaText: "If you're in Wilston and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["grange", "newmarket", "windsor", "gordon-park", "lutwyche", "alderley"],
     },
     {
         name: "Grange",
@@ -642,7 +642,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Grange's mix of heritage Queenslanders and modern renovations creates a genuine spread of subfloor conditions — some homes need timber stabilisation and levelling, others just need a clean concrete slab prepared for a direct-stick install. We assess each property rather than assuming one approach fits every Grange job.",
         whyChooseLocal: "We service Grange from Oxley with fast site visits and a finish suited to the character homes common in this part of Brisbane's inner north.",
         ctaText: "If you're in Grange and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["wilston", "gordon-park", "newmarket", "alderley", "windsor", "lutwyche"],
     },
     {
         name: "Alderley",
@@ -654,7 +654,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Alderley shares the character housing stock typical of this corridor between Kedron Brook and Breakfast Creek — a mix of original timber homes and newer renovations. Subfloor preparation varies accordingly, from stabilising old joists to levelling a concrete extension slab.",
         whyChooseLocal: "Quick access to Alderley from our Oxley base, with experience preparing the character homes typical of this stretch of Brisbane's inner north.",
         ctaText: "If you're in Alderley and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["enoggera", "newmarket", "grange", "wilston", "gaythorne", "ashgrove"],
     },
     {
         name: "Enoggera",
@@ -666,7 +666,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Enoggera's residential streets sit alongside the army barracks precinct, with a housing mix of older Queenslanders and more recent builds. We check subfloor type and moisture near the creek corridor before recommending a preparation method.",
         whyChooseLocal: "Fast site visits to Enoggera from Oxley, with moisture-aware preparation for properties closer to Enoggera Creek.",
         ctaText: "If you're in Enoggera and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["gaythorne", "alderley", "newmarket", "grange", "ashgrove", "wilston"],
     },
     {
         name: "Hendra",
@@ -678,7 +678,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Hendra's post-war housing stock has been steadily replaced over the past decade with high-end new builds and large renovations, alongside the traditional character Queenslanders that remain on the suburb's wide, tree-lined streets. That mix means every job is different — new-build concrete slabs need standard prep, while the older homes need subfloor assessment before a hybrid or timber floor goes down.",
         whyChooseLocal: "We're close enough to Hendra for fast site visits and understand the equestrian-heritage character streets that make this suburb distinct. Whether it's a full new build or a character home renovation, we scope the substrate properly before quoting.",
         ctaText: "If you're in Hendra and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["clayfield", "ascot", "hamilton", "kalinga", "wooloowin", "breakfast-creek"],
     },
     {
         name: "Camp Hill",
@@ -690,7 +690,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Camp Hill's classic timber Queenslanders sit alongside newer townhouses across its hilly streets, and Whites Hill Reserve borders much of the suburb. We assess subfloor condition carefully on the older homes here before any levelling or timber repair work begins.",
         whyChooseLocal: "We're experienced with the timber Queenslanders common across Camp Hill's hilly streets, and reach the suburb quickly via the Gateway from Oxley.",
         ctaText: "If you're in Camp Hill and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["coorparoo", "seven-hills", "carina", "norman-park", "carina-heights", "greenslopes"],
     },
     {
         name: "Upper Brookfield",
@@ -702,7 +702,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Upper Brookfield's low-density acreage properties often mean longer site access and larger floor areas than a standard suburban job, and older homes here need the same careful timber subfloor assessment as anywhere else, just with more ground to cover.",
         whyChooseLocal: "We plan properly for the acreage access and larger scope that Upper Brookfield jobs typically involve, reaching the area via the Centenary Highway from Oxley.",
         ctaText: "If you're in Upper Brookfield and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["brookfield", "pullenvale", "kenmore-hills", "upper-kedron", "the-gap", "kenmore"],
     },
     {
         name: "Clayfield",
@@ -714,7 +714,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Clayfield's original Queenslanders on generous blocks are common here, and many are being renovated rather than replaced, which means matching new flooring into existing rooms without a full gut. We check subfloor level and moisture carefully in these older homes before any hybrid or timber installation begins.",
         whyChooseLocal: "We reach Clayfield quickly from Oxley and know the renovation patterns common in this part of Brisbane's private school belt. Site visits are fast, and we work cleanly around occupied character homes.",
         ctaText: "If you're in Clayfield and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["kalinga", "wooloowin", "hendra", "ascot", "lutwyche", "hamilton"],
     },
     {
         name: "Milton",
@@ -726,7 +726,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Milton's mix of character homes and newer apartment and townhouse development means we assess each property individually — timber subfloor stabilisation for the older stock, concrete slab preparation for the rest.",
         whyChooseLocal: "Fast access to Milton from Oxley, with experience across both the suburb's character homes and its newer apartment stock.",
         ctaText: "If you're in Milton and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["auchenflower", "paddington", "petrie-terrace", "west-end", "red-hill", "toowong"],
     },
     {
         name: "Norman Park",
@@ -738,7 +738,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Norman Park's established homes near the train line and river typically sit on timber subfloors that need checking and stabilising before a new floor goes down, and we assess moisture carefully given the suburb's riverside edge.",
         whyChooseLocal: "We reach Norman Park efficiently via the Gateway from Oxley and bring a moisture-aware approach to its riverside pockets.",
         ctaText: "If you're in Norman Park and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["south-brisbane", "east-brisbane", "mount-gravatt", "seven-hills", "coorparoo", "hawthorne"],
     },
     {
         name: "Tarragindi",
@@ -750,7 +750,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Tarragindi's elevated, hilly streets carry a mix of established Queenslanders and more recent family homes, so subfloor assessment on-site determines whether a job needs timber stabilisation or straightforward slab levelling.",
         whyChooseLocal: "We service Tarragindi's hilltop streets from Oxley and assess each home's subfloor before recommending a preparation plan.",
         ctaText: "If you're in Tarragindi and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["holland-park-west", "greenslopes", "holland-park", "yeronga", "stones-corner", "yeerongpilly"],
     },
     {
         name: "Newmarket",
@@ -762,7 +762,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Newmarket's streets carry the same character housing pattern as its Wilston and Grange neighbours — elevated timber homes on the older blocks, with renovations and newer builds mixed through. We check the subfloor type on-site before recommending a preparation method.",
         whyChooseLocal: "Fast site visits from Oxley, and a good working knowledge of the character homes common across Newmarket and its neighbouring inner-north suburbs.",
         ctaText: "If you're in Newmarket and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["wilston", "alderley", "grange", "ashgrove", "red-hill", "windsor"],
     },
     {
         name: "Morningside",
@@ -774,7 +774,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Morningside's established housing stock is a genuine mix of Queenslanders and more recent builds, so we assess subfloor type on-site rather than assuming one preparation method fits every job in the suburb.",
         whyChooseLocal: "We service Morningside and its bordering suburbs from Oxley via the Gateway, with preparation matched to whichever housing era we're working on.",
         ctaText: "If you're in Morningside and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["balmoral", "hawthorne", "cannon-hill", "seven-hills", "norman-park", "bulimba"],
     },
     {
         name: "Holland Park West",
@@ -786,7 +786,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Holland Park West shares the established housing character of its neighbouring suburb, with a similar mix of older homes and newer infill needing different preparation approaches depending on the property.",
         whyChooseLocal: "We service Holland Park West from Oxley with the same suburb-by-suburb assessment approach we use across Brisbane's inner south.",
         ctaText: "If you're in Holland Park West and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["holland-park", "tarragindi", "mount-gravatt", "greenslopes", "stones-corner", "coorparoo"],
     },
     {
         name: "Taringa",
@@ -798,7 +798,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Taringa's mix of older and newer houses means subfloor conditions vary block to block — we check each property rather than assuming what's underneath, particularly on the suburb's hillier streets where original timber subfloors are common.",
         whyChooseLocal: "We reach Taringa quickly from Oxley and are used to the mixed older-and-newer housing stock typical of this part of Brisbane's west.",
         ctaText: "If you're in Taringa and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["indooroopilly", "toowong", "st-lucia", "auchenflower", "chelmer", "west-end"],
     },
     {
         name: "Carina",
@@ -810,7 +810,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Carina's housing stock spans post-war homes through to more recent builds, so we check subfloor type on-site before quoting — some jobs need timber stabilisation, others just need a slab levelled and cleaned.",
         whyChooseLocal: "We service Carina from Oxley via the Gateway corridor, with preparation matched to the property's actual construction era rather than a one-size approach.",
         ctaText: "If you're in Carina and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["carina-heights", "carindale", "seven-hills", "camp-hill", "cannon-hill", "norman-park"],
     },
     {
         name: "Auchenflower",
@@ -822,7 +822,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Auchenflower's hillside streets carry a lot of elevated timber Queenslanders, so subfloor stabilisation and levelling ahead of a new timber or hybrid floor is common work for us here.",
         whyChooseLocal: "We're experienced with the elevated, hillside timber subfloors typical of Auchenflower, and reach the suburb quickly from Oxley.",
         ctaText: "If you're in Auchenflower and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["milton", "toowong", "west-end", "paddington", "bardon", "taringa"],
     },
     {
         name: "Seven Hills",
@@ -834,7 +834,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Seven Hills' quiet, tree-lined streets and elevated topography mean its established homes typically sit on timber subfloors that benefit from stabilisation and levelling before a premium floor is installed.",
         whyChooseLocal: "We're familiar with the elevated, established housing typical of Seven Hills and reach the suburb quickly via the Gateway from Oxley.",
         ctaText: "If you're in Seven Hills and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["norman-park", "camp-hill", "cannon-hill", "carina", "morningside", "coorparoo"],
     },
     {
         name: "Cannon Hill",
@@ -846,7 +846,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Cannon Hill's residential streets carry a working mix of older homes and newer builds, so our preparation approach depends on the property — timber subfloor work for the established homes, standard slab prep for newer construction.",
         whyChooseLocal: "We reach Cannon Hill efficiently via the Gateway from Oxley, with the flexibility to handle both older-home and new-build preparation.",
         ctaText: "If you're in Cannon Hill and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["seven-hills", "morningside", "carina", "balmoral", "norman-park", "hawthorne"],
     },
     {
         name: "West End",
@@ -858,7 +858,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "West End's housing spans character workers' cottages through to newer mixed-use apartment buildings, so our preparation approach depends entirely on the property — timber subfloor work for the older Queenslanders, concrete slab prep for the newer developments.",
         whyChooseLocal: "We're familiar with both the character cottages and newer apartment stock in West End, and scope the job properly before quoting either way.",
         ctaText: "If you're in West End and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["highgate-hill", "toowong", "south-brisbane", "auchenflower", "milton", "st-lucia"],
     },
     {
         name: "Kenmore Hills",
@@ -870,7 +870,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Kenmore Hills shares the acreage character of its Brookfield-area neighbours, with larger blocks and homes that call for the same careful timber subfloor assessment and levelling as any established property, scaled up for the size of the job.",
         whyChooseLocal: "We're set up for the larger-scale acreage jobs typical of Kenmore Hills, reaching the area via the Centenary Highway from Oxley.",
         ctaText: "If you're in Kenmore Hills and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["kenmore", "chapel-hill", "brookfield", "indooroopilly", "jindalee", "fig-tree-pocket"],
     },
     {
         name: "Holland Park",
@@ -882,7 +882,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Holland Park's established homes near the business strip typically carry timber subfloors that need checking and stabilising before new flooring is installed, alongside more recent infill development that's usually concrete slab.",
         whyChooseLocal: "We're familiar with the mixed housing stock around Holland Park's café strip and reach the suburb efficiently from Oxley.",
         ctaText: "If you're in Holland Park and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["holland-park-west", "greenslopes", "mount-gravatt", "tarragindi", "camp-hill", "carina-heights"],
     },
     {
         name: "Coorparoo",
@@ -894,7 +894,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Coorparoo's early tramline-era development left a strong run of character timber homes, with newer townhouses and units filling in more recently. We assess subfloor type before quoting, since the preparation approach differs between the two.",
         whyChooseLocal: "We service Coorparoo from Oxley and are experienced with both its tramline-era character homes and its newer townhouse development.",
         ctaText: "If you're in Coorparoo and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["stones-corner", "camp-hill", "norman-park", "east-brisbane", "greenslopes", "seven-hills"],
     },
     {
         name: "Bridgeman Downs",
@@ -906,7 +906,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Bridgeman Downs' newer, larger homes on bigger blocks are almost always concrete slab, so our preparation work here is typically levelling, adhesive removal, and getting the slab ready for a premium hybrid or timber floor rather than subfloor stabilisation.",
         whyChooseLocal: "We travel to Bridgeman Downs from Oxley for site visits and quotes, and are set up for the concrete-slab prep this newer part of Brisbane's north needs.",
         ctaText: "If you're in Bridgeman Downs and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["mcdowall", "wavell-heights", "grange", "kedron", "enoggera", "gaythorne"],
     },
     {
         name: "Kalinga",
@@ -918,7 +918,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Kalinga's proximity to Breakfast Creek and the Brisbane River means moisture checks are part of standard preparation here, alongside the usual timber subfloor assessment found in this character-home pocket.",
         whyChooseLocal: "Fast access to Kalinga from Oxley, with the moisture-aware preparation approach that riverside pockets of Brisbane's inner north need.",
         ctaText: "If you're in Kalinga and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["wooloowin", "clayfield", "kedron", "lutwyche", "wavell-heights", "hendra"],
     },
     {
         name: "Lutwyche",
@@ -930,7 +930,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Lutwyche's housing runs from older timber cottages near the main road to more recent townhouse and unit development further out. We prepare each substrate type differently — timber subfloor work for the older stock, concrete slab prep for the newer builds.",
         whyChooseLocal: "We reach Lutwyche quickly from Oxley and are used to the mixed housing stock around the Lutwyche Road corridor.",
         ctaText: "If you're in Lutwyche and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["wooloowin", "windsor", "gordon-park", "grange", "wilston", "kalinga"],
     },
     {
         name: "Windsor",
@@ -942,7 +942,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Windsor sits within Brisbane's golden 4–5km radius of character suburbs, with a housing mix of original Queenslanders and more recent infill. We assess subfloor condition on a case-by-case basis here, since renovated homes and untouched originals need very different preparation before new flooring goes down.",
         whyChooseLocal: "We're close to Windsor from our Oxley base and familiar with the character housing common to this stretch of the inner north. Fast site visits, and preparation matched to whichever era of home we're working on.",
         ctaText: "If you're in Windsor and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["lutwyche", "wilston", "newstead", "grange", "gordon-park", "breakfast-creek"],
     },
     {
         name: "Wooloowin",
@@ -954,7 +954,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Wooloowin's character homes near the train line typically have original timber subfloors that need stabilising and levelling before new flooring goes down, a common job for us in this part of Brisbane's inner north.",
         whyChooseLocal: "We reach Wooloowin quickly from Oxley and regularly work on the timber-subfloor character homes typical of this rail corridor.",
         ctaText: "If you're in Wooloowin and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["lutwyche", "kalinga", "clayfield", "gordon-park", "windsor", "kedron"],
     },
     {
         name: "Kangaroo Point",
@@ -966,7 +966,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Kangaroo Point's mix of older houses and riverfront apartment towers means preparation varies by building — house-style timber subfloor work on the peninsula's older streets, and slab levelling with body corporate access requirements in the towers closer to the river.",
         whyChooseLocal: "We handle both house and apartment jobs in Kangaroo Point, from timber subfloor stabilisation to lift-access apartment installs, with fast quotes from our Oxley base.",
         ctaText: "If you're in Kangaroo Point and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["east-brisbane", "new-farm", "south-brisbane", "fortitude-valley", "spring-hill", "highgate-hill"],
     },
     {
         name: "Newstead",
@@ -978,7 +978,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Newstead's apartment towers mean concrete slab preparation is the norm — levelling, adhesive removal from previous coverings, and acoustic-compliant underlay where body corporate rules require it.",
         whyChooseLocal: "We're used to apartment building access and body corporate requirements around Newstead, and keep site work tidy in occupied buildings.",
         ctaText: "If you're in Newstead and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["breakfast-creek", "teneriffe", "bulimba", "fortitude-valley", "windsor", "hamilton"],
     },
     {
         name: "Petrie Terrace",
@@ -990,7 +990,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Petrie Terrace's older workers' cottages and terrace housing typically sit on timber subfloors that need stabilising before new flooring goes down, a common job for us in this tightly built inner-city pocket.",
         whyChooseLocal: "We work efficiently in Petrie Terrace's tight inner-city blocks and are experienced with the timber subfloor repairs its older housing stock usually needs.",
         ctaText: "If you're in Petrie Terrace and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["spring-hill", "paddington", "milton", "red-hill", "south-brisbane", "auchenflower"],
     },
     {
         name: "Gordon Park",
@@ -1002,7 +1002,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Gordon Park's housing is a working mix of original character homes and more recent builds, common across this stretch of Brisbane's inner north. We check subfloor type before quoting, since the right preparation method depends on what's actually under the existing floor.",
         whyChooseLocal: "We're close enough to Gordon Park for fast site visits and know the character-and-infill housing mix typical of this part of Brisbane.",
         ctaText: "If you're in Gordon Park and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["grange", "lutwyche", "kedron", "wooloowin", "wilston", "windsor"],
     },
     {
         name: "Highgate Hill",
@@ -1014,7 +1014,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Highgate Hill's steep streets and elevated Queenslanders are common here, so subfloor stabilisation and levelling on older timber homes is regular work for us, alongside preparation for the suburb's newer townhouse development.",
         whyChooseLocal: "We're experienced with the elevated, hillside Queenslanders typical of Highgate Hill and reach the suburb quickly from Oxley.",
         ctaText: "If you're in Highgate Hill and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["south-brisbane", "west-end", "st-lucia", "kangaroo-point", "toowong", "milton"],
     },
     {
         name: "Pinjarra Hills",
@@ -1026,7 +1026,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Pinjarra Hills' acreage properties share the same rural-residential character as neighbouring Brookfield — larger blocks, often larger homes, and older timber subfloors that need proper assessment before a new floor goes in.",
         whyChooseLocal: "We handle the acreage-scale access and logistics typical of Pinjarra Hills properties, reaching the area via the Centenary Highway from Oxley.",
         ctaText: "If you're in Pinjarra Hills and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["westlake", "pullenvale", "jindalee", "kenmore", "brookfield", "seventeen-mile-rocks"],
     },
     {
         name: "Gumdale",
@@ -1038,7 +1038,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Gumdale's larger acreage blocks, alongside its newer smaller-lot estate, mean we plan each job differently — acreage-scale access and timber subfloor checks for the older properties, standard slab preparation for the newer estate homes.",
         whyChooseLocal: "We handle both the acreage properties and newer estate homes in Gumdale, reaching the area via the Gateway from Oxley.",
         ctaText: "If you're in Gumdale and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["wakerley", "chandler", "carindale", "manly", "carina-heights", "carina"],
     },
     {
         name: "Kedron",
@@ -1050,7 +1050,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Kedron's older streets carry timber subfloors that need stabilising before a premium hybrid or timber floor goes down, while newer sections closer to the brook are typically concrete slab. We treat the two differently rather than applying one preparation method across the board.",
         whyChooseLocal: "Fast site visits to Kedron from our Oxley base, with preparation methods matched to whichever era of home we're working on.",
         ctaText: "If you're in Kedron and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["gordon-park", "kalinga", "wavell-heights", "wooloowin", "lutwyche", "grange"],
     },
     {
         name: "Wakerley",
@@ -1062,7 +1062,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Wakerley's housing is largely more recent construction on concrete slab, so preparation here typically means levelling and getting the substrate flooring-ready rather than timber subfloor repair.",
         whyChooseLocal: "We're set up for the concrete-slab preparation typical of Wakerley's newer housing stock, with access via the Gateway from Oxley.",
         ctaText: "If you're in Wakerley and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["gumdale", "chandler", "manly", "carindale", "carina", "carina-heights"],
     },
     {
         name: "Yeronga",
@@ -1074,7 +1074,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Yeronga's character homes near the river and rail line often sit on original timber subfloors, so stabilising and levelling that structure is common groundwork before a new timber or hybrid floor goes in.",
         whyChooseLocal: "We're used to the timber subfloor work Yeronga's riverside character homes typically need, with practical access from Oxley.",
         ctaText: "If you're in Yeronga and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["yeerongpilly", "tennyson", "st-lucia", "tarragindi", "highgate-hill", "graceville"],
     },
     {
         name: "Fortitude Valley",
@@ -1086,7 +1086,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Fortitude Valley's mix of converted warehouse apartments and newer high-rise units means most of our work here is concrete slab preparation — levelling, dust-controlled grinding, and body corporate-friendly site management for buildings with lifts and shared access.",
         whyChooseLocal: "We're set up for apartment and warehouse-conversion logistics in Fortitude Valley — lift bookings, loading access, and clean work in occupied buildings — alongside standard residential jobs.",
         ctaText: "If you're in Fortitude Valley and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["spring-hill", "teneriffe", "new-farm", "newstead", "kangaroo-point", "breakfast-creek"],
     },
     {
         name: "East Brisbane",
@@ -1098,7 +1098,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "East Brisbane's older homes, many close to a bend in the Brisbane River, need careful moisture and subfloor assessment before new flooring goes down, while the suburb's newer townhouse development is typically standard slab preparation.",
         whyChooseLocal: "We bring a moisture-aware approach to East Brisbane's riverside pockets and reach the suburb quickly from Oxley.",
         ctaText: "If you're in East Brisbane and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["south-brisbane", "norman-park", "mount-gravatt", "kangaroo-point", "stones-corner", "coorparoo"],
     },
     {
         name: "South Brisbane",
@@ -1110,7 +1110,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "South Brisbane's residential stock is now dominated by apartment and townhouse development around the cultural precinct, so most of our work here is concrete slab levelling and preparation with the dust control and building access that occupied apartment blocks require.",
         whyChooseLocal: "We're set up for apartment building access and dust-controlled work in South Brisbane's higher-density streets, with fast quotes from Oxley.",
         ctaText: "If you're in South Brisbane and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["east-brisbane", "norman-park", "mount-gravatt", "highgate-hill", "west-end", "kangaroo-point"],
     },
     {
         name: "Tennyson",
@@ -1122,7 +1122,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Tennyson's riverside apartment developments call for concrete slab preparation with body corporate-friendly site management, while the suburb's older pockets need the usual timber subfloor assessment before new flooring is installed.",
         whyChooseLocal: "We handle both apartment and house-style preparation in Tennyson, with fast quotes from our Oxley base.",
         ctaText: "If you're in Tennyson and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["yeerongpilly", "yeronga", "graceville", "sherwood", "corinda", "chelmer"],
     },
     {
         name: "Gaythorne",
@@ -1134,7 +1134,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Gaythorne's housing mix includes established character homes and newer infill near the Enoggera Army Barracks precinct. Subfloor preparation depends on which you're dealing with — timber stabilisation for the older stock, standard slab prep for newer builds.",
         whyChooseLocal: "We service Gaythorne from Oxley and are familiar with the mixed housing stock in this part of Brisbane's northwest.",
         ctaText: "If you're in Gaythorne and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["enoggera", "alderley", "ashgrove", "newmarket", "grange", "mcdowall"],
     },
     {
         name: "Westlake",
@@ -1146,7 +1146,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Westlake's housing is largely more recent construction on concrete slab, so our preparation work here typically centres on levelling, adhesive removal from previous coverings, and getting the slab flooring-ready rather than timber subfloor repair.",
         whyChooseLocal: "We reach Westlake efficiently from our Oxley base and are set up for the concrete-slab preparation this newer western suburb typically needs.",
         ctaText: "If you're in Westlake and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["pinjarra-hills", "jindalee", "pullenvale", "seventeen-mile-rocks", "kenmore", "fig-tree-pocket"],
     },
     {
         name: "Upper Kedron",
@@ -1158,7 +1158,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Upper Kedron's newer housing on larger blocks is typically concrete slab, so most of our preparation work here is levelling and getting the substrate ready for flooring rather than timber subfloor stabilisation.",
         whyChooseLocal: "We service Upper Kedron from Oxley and are set up for the concrete-slab preparation common to this outer northwestern suburb.",
         ctaText: "If you're in Upper Kedron and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["the-gap", "gaythorne", "enoggera", "ashgrove", "upper-brookfield", "bardon"],
     },
     {
         name: "Seventeen Mile Rocks",
@@ -1170,7 +1170,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Seventeen Mile Rocks' riverside position means moisture checks are part of our standard preparation here, on top of the usual subfloor and level assessment before new flooring is installed.",
         whyChooseLocal: "We bring a moisture-aware approach to Seventeen Mile Rocks' riverside properties, with practical access from Oxley.",
         ctaText: "If you're in Seventeen Mile Rocks and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["oxley", "fig-tree-pocket", "jindalee", "corinda", "sherwood", "graceville"],
     },
     {
         name: "Wavell Heights",
@@ -1182,7 +1182,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Wavell Heights' elevation and established housing stock mean timber subfloor work is common, alongside the levelling jobs that come with any renovation on an older Brisbane home. We assess each property's substrate before recommending a preparation plan.",
         whyChooseLocal: "We reach Wavell Heights efficiently from Oxley and understand the elevated, established housing typical of Brisbane's northside.",
         ctaText: "If you're in Wavell Heights and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["kedron", "gordon-park", "wilston", "kalinga", "wooloowin", "clayfield"],
     },
     {
         name: "Chandler",
@@ -1194,7 +1194,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Chandler's acreage and equestrian properties are typically larger jobs with more ground to cover, and we plan material and access logistics accordingly, alongside the usual subfloor assessment for the home itself.",
         whyChooseLocal: "We're set up for the larger acreage-style jobs common in Chandler, reaching the area via the Gateway from Oxley.",
         ctaText: "If you're in Chandler and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["gumdale", "wakerley", "carindale", "carina-heights", "carina", "manly"],
     },
     {
         name: "Manly",
@@ -1206,7 +1206,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Manly's bayside position means moisture and humidity checks are part of our standard preparation, on top of the usual subfloor assessment for the suburb's mix of established homes and newer builds.",
         whyChooseLocal: "We bring a moisture-aware approach to Manly's bayside properties, with access via the Gateway from Oxley.",
         ctaText: "If you're in Manly and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["wakerley", "gumdale", "chandler", "cannon-hill", "carindale", "carina"],
     },
     {
         name: "McDowall",
@@ -1218,7 +1218,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "McDowall's housing stock is a mix of established brick-and-tile homes and more recent builds, so most of our preparation work here is concrete slab levelling and adhesive removal rather than timber subfloor stabilisation.",
         whyChooseLocal: "We service McDowall from Oxley and are used to the concrete-slab housing stock typical of Brisbane's newer northside suburbs.",
         ctaText: "If you're in McDowall and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["bridgeman-downs", "enoggera", "gaythorne", "kedron", "alderley", "gordon-park"],
     },
     {
         name: "Yeerongpilly",
@@ -1230,7 +1230,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Yeerongpilly's newer townhouse and unit development sits alongside older character homes, so we treat each job on its merits — concrete slab preparation for the newer builds, timber subfloor work for the rest.",
         whyChooseLocal: "We service Yeerongpilly's mix of new development and older housing from Oxley, matching preparation to whichever we're working on.",
         ctaText: "If you're in Yeerongpilly and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["tennyson", "yeronga", "graceville", "sherwood", "tarragindi", "corinda"],
     },
     {
         name: "Carina Heights",
@@ -1242,7 +1242,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Carina Heights' mix of post-war and contemporary housing, plus its newer townhouses and low-rise apartments, means we see a real spread of subfloor types here — concrete slab preparation is the most common job, alongside occasional timber subfloor work in the older pockets.",
         whyChooseLocal: "We reach Carina Heights efficiently via the Gateway from Oxley, with experience across its mixed housing stock from post-war homes to newer townhouses.",
         ctaText: "If you're in Carina Heights and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["carindale", "carina", "camp-hill", "seven-hills", "holland-park", "cannon-hill"],
     },
     {
         name: "Greenslopes",
@@ -1254,7 +1254,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Greenslopes' housing runs from early-tramline-era character homes through to newer builds, so preparation varies by property — timber subfloor stabilisation for the older stock, standard slab work for the rest.",
         whyChooseLocal: "We service Greenslopes from Oxley and assess each property's subfloor before recommending a preparation method.",
         ctaText: "If you're in Greenslopes and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["stones-corner", "coorparoo", "tarragindi", "holland-park", "holland-park-west", "east-brisbane"],
     },
     {
         name: "Stones Corner",
@@ -1266,7 +1266,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Stones Corner's mix of older homes near the café strip and newer apartment development close to the junction means we see both timber subfloor jobs and concrete slab preparation here, depending on the property.",
         whyChooseLocal: "We reach Stones Corner efficiently from Oxley and are used to the mixed housing stock around this busy inner-suburban junction.",
         ctaText: "If you're in Stones Corner and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["greenslopes", "coorparoo", "east-brisbane", "kangaroo-point", "norman-park", "camp-hill"],
     },
     {
         name: "Breakfast Creek",
@@ -1278,7 +1278,7 @@ export const flooringInstallationSuburbs: FlooringInstallationSuburb[] = [
         localRelevance: "Breakfast Creek's mix of older riverside homes and converted industrial buildings means moisture-aware preparation is standard here, alongside the usual subfloor assessment before a new floor goes down.",
         whyChooseLocal: "We bring a moisture-aware approach to preparation around Breakfast Creek's riverside pocket, with fast access from Oxley.",
         ctaText: "If you're in Breakfast Creek and looking for a professional flooring installer, contact us today for a quote.",
-        nearbySuburbs: ["paddington", "new-farm", "bulimba", "indooroopilly", "toowong", "bardon"],
+        nearbySuburbs: ["newstead", "hamilton", "ascot", "bulimba", "teneriffe", "windsor"],
     },
 ];
 
