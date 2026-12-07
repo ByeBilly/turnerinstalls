@@ -149,6 +149,18 @@ export default function ContactForm() {
             });
 
             if (response.ok) {
+                // Same event name as the hero form, so any GTM trigger / Google Ads
+                // conversion built on fast_quote_submit also counts contact-page leads.
+                const w = window as Window & { dataLayer?: unknown[] };
+                w.dataLayer = w.dataLayer || [];
+                w.dataLayer.push({
+                    event: "fast_quote_submit",
+                    form_id: "contact_page",
+                    source: "Turner Installs Contact Page",
+                    page_path: window.location.pathname,
+                    page_url: window.location.href,
+                    contact_method: "email",
+                });
                 setStatus("success");
                 setFormData({ name: "", email: "", message: "", _honey: "" });
                 clearAttachments();
