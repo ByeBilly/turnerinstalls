@@ -40,6 +40,7 @@ export default function SunshineCoast() {
     return (
         <RegionPrepPage
             region="Sunshine Coast"
+            heading={<>Floor Preparation and Levelling on the <span className="text-yellow-500">Sunshine Coast</span></>}
             path="/locations/sunshine-coast"
             heroImage="/installspics/finished/modern-timber-flooring-living-room.jpg"
             heroImageAlt="Modern timber flooring in a living room after floor preparation"

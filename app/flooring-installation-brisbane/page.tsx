@@ -5,6 +5,8 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import SEOCTA from "@/components/SEOCTA";
 import { siteImages } from "@/data/siteImages";
 import ModernGallery from "@/components/ModernGallery";
+import FAQSection from "@/components/FAQSection";
+import FAQSchema from "@/components/FAQSchema";
 import type { Metadata } from "next";
 import { buildPageMetadata, safeJsonLd } from "@/lib/seo";
 import { buildServiceSchema } from "@/lib/business";
@@ -21,6 +23,63 @@ export const metadata: Metadata = buildPageMetadata({
     ogSubtitle: ogDescription,
 });
 
+const floorTypes = [
+    {
+        name: "Timber flooring",
+        copy: "Solid and engineered boards. We plan board direction to suit the light and the room, keep the expansion gaps the product needs, and finish doorways and wet-area edges with clean transitions.",
+    },
+    {
+        name: "Hybrid flooring",
+        copy: "Rigid-core planks that click together as a floating floor. The locking joints are sensitive to dips and humps, so the slab or timber base is brought within the maker's flatness limit first.",
+    },
+    {
+        name: "Vinyl plank flooring",
+        copy: "Direct-stick vinyl plank (LVP) shows every bump under it. We grind, patch and level the base smooth, then trowel the adhesive and roll the planks for a quiet, solid bond.",
+    },
+    {
+        name: "Laminate flooring",
+        copy: "A hard-wearing timber look for busy homes. Laid over the right underlay on a flat base, with expansion room around cabinets and neat scotia or skirting finishes.",
+    },
+];
+
+const installSteps = [
+    { title: "Enquiry and photos", copy: "Send your suburb, the rough floor area and a few photos of the floor you have now, so we understand the job early." },
+    { title: "Site measure", copy: "We look at the floor, the levels, access and the trims you will need." },
+    { title: "Written quote", copy: "One quote that covers the uplift, the floor prep, the installation and taking the rubbish away." },
+    { title: "Floor preparation", copy: "The old floor comes up and the base is ground, patched or self-levelled as needed." },
+    { title: "Installation and handover", copy: "We lay the new floor, fit the trims, clean up and walk you through the finished job." },
+];
+
+const subfloorChecks = [
+    ["Flatness", "High spots, slab undulations and dips beyond what the flooring maker allows."],
+    ["Movement", "Bouncy joists, loose sheets and loose fixings in older timber subfloors."],
+    ["Contaminants", "Paint overspray, curing compounds and loose debris that stop things bonding."],
+    ["Old adhesive", "Carpet glue, tile adhesive and old coatings left on the slab."],
+];
+
+const faqs = [
+    {
+        question: "Do you remove the existing flooring?",
+        answer: "Yes. We lift carpet, tiles, slate, vinyl and smoothedge, and take the rubbish away on our own truck.",
+    },
+    {
+        question: "Can new flooring go over tiles?",
+        answer: "Sometimes. Hybrid can go over tiles that are flat and firmly bonded, after the lips are ground and the grout lines filled, as long as the doors still clear. Hollow or uneven tiles come up first. Our hybrid-over-tiles guide explains how we decide.",
+    },
+    {
+        question: "How do you handle uneven floors?",
+        answer: "We grind down the high spots, patch damaged areas and pour self-levelling compound into the lows, so the floor is within the product's flatness limit before anything is laid.",
+    },
+    {
+        question: "Why does the subfloor matter so much?",
+        answer: "Most flooring problems, like clicking joints, gaps between boards or vinyl that shows every dip, come from what is under the floor. The flooring maker's warranty also depends on the base meeting its installation guide.",
+    },
+    {
+        question: "What helps you quote quickly?",
+        answer: "Your suburb, the rough floor area in square metres, what is on the floor now, what you want to lay, a few photos and when you would like it done.",
+    },
+];
+
 export default function FlooringInstallationBrisbanePage() {
     return (
         <>
@@ -31,7 +90,7 @@ export default function FlooringInstallationBrisbanePage() {
             <ServiceHero
                 title={
                     <>
-                        Flooring Installation <span className="text-yellow-500">Brisbane</span>
+                        Flooring Installation in <span className="text-yellow-500">Brisbane</span>
                     </>
                 }
                 subtitle="Premium timber, hybrid, vinyl and laminate flooring across Brisbane, Ipswich, Logan, and Moreton Bay. Oxley-based. 30+ suburbs."
@@ -77,6 +136,66 @@ export default function FlooringInstallationBrisbanePage() {
                             Hybrid over tiles
                         </Link>
                     </div>
+                </div>
+            </section>
+
+            <section className="py-16 bg-white">
+                <div className="max-w-6xl mx-auto px-5">
+                    <h2 className="text-3xl font-black mb-4 text-slate-900">Flooring we install</h2>
+                    <p className="mb-8 max-w-3xl text-slate-600">
+                        We match the installation method to the product and the floor underneath it.
+                    </p>
+                    <div className="grid gap-5 md:grid-cols-2">
+                        {floorTypes.map((t) => (
+                            <div key={t.name} className="border border-slate-200 p-6">
+                                <h3 className="text-lg font-black text-slate-900 mb-2">{t.name}</h3>
+                                <p className="text-slate-600 leading-relaxed">{t.copy}</p>
+                            </div>
+                        ))}
+                    </div>
+                </div>
+            </section>
+
+            <section className="py-16 bg-slate-50 border-y border-slate-200">
+                <div className="max-w-6xl mx-auto px-5">
+                    <h2 className="text-3xl font-black mb-4 text-slate-900">Our flooring installation process</h2>
+                    <p className="mb-8 max-w-3xl text-slate-600">
+                        One crew from the first message to the handover, so nobody is waiting on another trade.
+                    </p>
+                    <ol className="grid gap-5 md:grid-cols-5">
+                        {installSteps.map((step, i) => (
+                            <li key={step.title} className="bg-white border border-slate-200 p-5">
+                                <span className="text-sm font-black text-yellow-600">{String(i + 1).padStart(2, "0")}</span>
+                                <h3 className="mt-1 mb-2 font-black text-slate-900">{step.title}</h3>
+                                <p className="text-sm leading-6 text-slate-600">{step.copy}</p>
+                            </li>
+                        ))}
+                    </ol>
+                </div>
+            </section>
+
+            <section className="py-16 bg-white">
+                <div className="max-w-4xl mx-auto px-5">
+                    <h2 className="text-3xl font-black mb-4 text-slate-900">What we check before installing</h2>
+                    <p className="mb-6 text-slate-700 leading-relaxed">
+                        Skipping the subfloor check is the quickest way to creaking boards, gapping joins or a voided
+                        product warranty. Before our Brisbane flooring installers lay anything, we look at:
+                    </p>
+                    <ul className="space-y-3 text-slate-700">
+                        {subfloorChecks.map(([title, copy]) => (
+                            <li key={title} className="flex items-start gap-3">
+                                <span className="text-yellow-500 mt-1">✓</span>
+                                <span><strong className="text-slate-900">{title}:</strong> {copy}</span>
+                            </li>
+                        ))}
+                    </ul>
+                    <p className="mt-6 text-slate-700 leading-relaxed">
+                        When we find problems, our own{" "}
+                        <Link href="/services/floor-preparation" className="font-semibold text-yellow-700 underline underline-offset-4">floor preparation</Link>{" "}
+                        and{" "}
+                        <Link href="/services/concrete-grinding" className="font-semibold text-yellow-700 underline underline-offset-4">concrete grinding</Link>{" "}
+                        gear brings the floor back to spec before installation starts.
+                    </p>
                 </div>
             </section>
 
@@ -162,12 +281,15 @@ export default function FlooringInstallationBrisbanePage() {
                 </div>
             </section>
 
+            <FAQSection title="Flooring installation questions" items={faqs} />
+
             <SEOCTA
                 title="Brisbane Flooring—Get a Quote"
                 subtitle="We're based in Oxley and service 30+ suburbs. Free site visits. No obligation."
                 buttonText="Get Brisbane Quote"
             />
 
+            <FAQSchema faqs={faqs} />
             <script
                 type="application/ld+json"
                 dangerouslySetInnerHTML={{

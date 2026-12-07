@@ -29,8 +29,11 @@ export default function RegionPrepPage({
     areas,
     gallery,
     faqs,
+    heading,
 }: {
     region: string;
+    /** Optional custom H1; defaults to "Floor Preparation <region>". */
+    heading?: React.ReactNode;
     path: string;
     heroImage: string;
     heroImageAlt: string;
@@ -49,7 +52,7 @@ export default function RegionPrepPage({
                 { name: region, url: path },
             ]} />
             <ServiceHero
-                title={<>Floor Preparation <span className="text-yellow-500">{region}</span></>}
+                title={heading ?? <>Floor Preparation <span className="text-yellow-500">{region}</span></>}
                 subtitle={subtitle}
                 imagePath={heroImage}
                 imageAlt={heroImageAlt}

@@ -140,6 +140,14 @@ const faqs = [
         answer: "Yes. We uplift carpet, underlay and smoothedge, ceramic tiles, vinyl and old timber, mechanically remove tile adhesive and carpet glue, and take the rubbish away on our own truck.",
     },
     {
+        question: "Is the grinding dust-controlled?",
+        answer: "Yes. Our grinders run with industrial dust extraction, which keeps airborne dust well down inside occupied homes and on commercial sites.",
+    },
+    {
+        question: "Can you prepare timber subfloors too?",
+        answer: "Yes. On older hardwood boards, yellow tongue and plywood we deal with movement first: re-screwing loose sheets, sanding or planing high joints, then patching so the surface is flat and firm for the new floor.",
+    },
+    {
         question: "How much does floor preparation cost in Brisbane?",
         answer: "It depends on what is on the floor now, how uneven the slab is and how much area needs levelling. We give a fixed quote after looking at the floor. Our cost guide explains what drives the price.",
     },
