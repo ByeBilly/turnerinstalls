@@ -15,7 +15,7 @@ import RecentJobs from "@/components/RecentJobs";
 import FloorPrepUpliftModule from "@/components/FloorPrepUpliftModule";
 import SuburbLogisticsProof from "@/components/SuburbLogisticsProof";
 import type { Metadata } from "next";
-import { suburbMetaDescriptions } from "@/data/suburbMetaOverrides";
+import { agencyTitleSuburbs, suburbMetaDescriptions } from "@/data/suburbMetaOverrides";
 import { buildServiceSchema } from "@/lib/business";
 import { buildPageMetadata, safeJsonLd } from "@/lib/seo";
 
@@ -36,9 +36,11 @@ export async function generateMetadata({
 
     // Drop "& Floor Prep" only when the full title (with " | Turner Installs") would pass ~65 characters.
     const fullTitle = `${data.name} Flooring Installation & Floor Prep`;
-    const title = `${fullTitle} | Turner Installs`.length > 65
-        ? `${data.name} Flooring Installation`
-        : fullTitle;
+    const title = agencyTitleSuburbs.has(data.slug)
+        ? `Flooring Installation ${data.name}`
+        : `${fullTitle} | Turner Installs`.length > 65
+            ? `${data.name} Flooring Installation`
+            : fullTitle;
     const description = suburbMetaDescriptions[data.slug]
         ?? `Flooring installation in ${data.name} with floor prep by the same crew: uplift, grinding and levelling, then timber, hybrid, vinyl or laminate. Free quote.`;
     return buildPageMetadata({

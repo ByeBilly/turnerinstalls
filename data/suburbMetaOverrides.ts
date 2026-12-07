@@ -40,3 +40,13 @@ export const suburbMetaDescriptions: Record<string, string> = {
     "holland-park-west":
         "Turner Installs reviews the subfloor, lifts old flooring and installs timber, hybrid, vinyl plank or laminate in Holland Park West homes. Request a quote today.",
 };
+
+/**
+ * Suburbs where we use the agency's title format "Flooring Installation <Suburb>"
+ * (Oct + Nov 2026 worksheet). Trial from 2026-12-07: compare GSC clicks and
+ * impressions for these pages against the other suburb pages after a week.
+ */
+export const agencyTitleSuburbs = new Set<string>([
+    "kenmore-hills", "petrie-terrace", "wavell-heights", "breakfast-creek", "bridgeman-downs",
+    "carina-heights", "morningside", "newmarket", "kangaroo-point", "north-lakes", "holland-park-west",
+]);
