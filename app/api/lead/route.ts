@@ -172,9 +172,15 @@ export async function POST(request: Request) {
         }
 
         const resend = new Resend(resendApiKey);
+        const copyTo = (process.env.LEAD_COPY_TO || '')
+            .split(',')
+            .map((a) => a.trim())
+            .filter((a) => EMAIL_RE.test(a));
         const result = await resend.emails.send({
             from: FORM_FROM,
             to: FORM_TO,
+            // Hidden copies (comma-separated) set in Vercel, never in this public repo.
+            bcc: copyTo.length ? copyTo : undefined,
             replyTo: email.replyTo,
             subject: email.subject,
             text: email.text,
