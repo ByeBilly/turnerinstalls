@@ -49,7 +49,7 @@ export default function Footer() {
 
           {/* Quick Links */}
           <div>
-            <h4 className="text-slate-900 font-bold uppercase tracking-wider mb-6 border-b border-slate-200 pb-2 inline-block">Navigation</h4>
+            <h3 className="text-slate-900 font-bold uppercase tracking-wider mb-6 border-b border-slate-200 pb-2 inline-block">Navigation</h3>
             <div className="flex flex-col gap-3">
               <Link href="/" className="hover:text-yellow-600 transition-colors">Home</Link>
               <Link href="/flooring-installation-brisbane" className="hover:text-yellow-600 transition-colors">Flooring Brisbane</Link>
@@ -65,7 +65,7 @@ export default function Footer() {
 
           {/* Contact */}
           <div data-nosnippet>
-            <h4 className="text-slate-900 font-bold uppercase tracking-wider mb-6 border-b border-slate-200 pb-2 inline-block">Contact</h4>
+            <h3 className="text-slate-900 font-bold uppercase tracking-wider mb-6 border-b border-slate-200 pb-2 inline-block">Contact</h3>
             <div className="flex flex-col gap-4">
               <div>
                 <strong className="text-slate-900 block mb-1">Phone</strong>

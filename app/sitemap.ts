@@ -4,11 +4,29 @@ import { flooringInstallationSuburbs } from '@/data/flooringInstallationSuburbs'
 import { blogPosts } from '@/data/blogPosts';
 import { BASE_URL } from '@/lib/business';
 
-// Bump this when service/location page copy is actually edited, rather than
-// letting every build stamp `lastmod` with the current instant — a lastmod
-// that changes on every deploy regardless of content changes tells crawlers
-// nothing about real freshness.
-const CONTENT_LAST_UPDATED = new Date('2026-10-13');
+// Dates the page copy or in-page links really changed. Update the matching
+// entry in every publish that edits a page; never stamp the build time, and
+// never bump pages that did not change, or Google stops trusting lastmod.
+const CONTENT_LAST_UPDATED = new Date('2026-10-13'); // pages with no entry below
+const INSTALL_SUBURBS_UPDATED = new Date('2026-12-07');
+const FLOOR_PREP_SUBURBS_UPDATED = new Date('2026-10-21');
+const PAGE_UPDATED: Record<string, string> = {
+    '': '2026-12-24',
+    '/blog': '2026-10-21',
+    '/flooring-installation-brisbane': '2026-12-07',
+    '/residential': '2026-12-07',
+    '/locations/gold-coast': '2026-12-24',
+    '/locations/sunshine-coast': '2026-12-07',
+    '/services/floor-preparation': '2026-12-24',
+    '/services/subfloor-repairs': '2026-12-24',
+    '/services/concrete-grinding': '2026-12-24',
+    '/services/floor-levelling-concrete-grinding': '2026-12-24',
+    '/services/adhesive-removal': '2026-12-24',
+    '/services/epoxy-removal': '2026-12-24',
+    '/services/floor-levelling': '2026-12-24',
+    '/services/industrial-surface-prep': '2026-12-24',
+    '/services/moisture-barriers': '2026-12-24',
+};
 
 export default function sitemap(): MetadataRoute.Sitemap {
     const baseUrl = BASE_URL;
@@ -45,7 +63,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         '/services/moisture-barriers',
     ].map((route) => ({
         url: `${baseUrl}${route}`,
-        lastModified: CONTENT_LAST_UPDATED,
+        lastModified: PAGE_UPDATED[route] ? new Date(PAGE_UPDATED[route]) : CONTENT_LAST_UPDATED,
         changeFrequency: 'monthly' as const,
         priority: route === '' ? 1.0 : 0.8,
     }));
@@ -53,7 +71,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // 2. Flooring Installation suburb pages (Oxley catchment)
     const flooringInstallationPages = flooringInstallationSuburbs.map((suburb) => ({
         url: `${baseUrl}/flooring-installation/${suburb.slug}`,
-        lastModified: CONTENT_LAST_UPDATED,
+        lastModified: INSTALL_SUBURBS_UPDATED,
         changeFrequency: 'weekly' as const,
         priority: 0.9,
     }));
@@ -62,7 +80,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // signals reflect when a post actually last changed.
     const blogPages = blogPosts.map((post) => ({
         url: `${baseUrl}/blog/${post.slug}`,
-        lastModified: new Date(post.publishedAt),
+        lastModified: new Date(post.updatedAt ?? post.publishedAt),
         changeFrequency: 'monthly' as const,
         priority: 0.7,
     }));
@@ -87,7 +105,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
         return {
             url: `${baseUrl}${suburbPath}/floor-preparation`,
-            lastModified: CONTENT_LAST_UPDATED,
+            lastModified: FLOOR_PREP_SUBURBS_UPDATED,
             changeFrequency: 'weekly' as const,
             priority: 0.9, // High priority for "money keywords"
         };

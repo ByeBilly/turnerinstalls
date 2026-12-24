@@ -121,6 +121,7 @@ export default function EpoxyRemoval() {
 
             <FAQSection items={faqs} />
 
+            <InternalLinks type="services" current="/services/epoxy-removal" />
             <InternalLinks type="locations" />
 
             <SEOCTA

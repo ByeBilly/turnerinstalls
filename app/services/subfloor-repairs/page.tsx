@@ -130,6 +130,7 @@ export default function SubfloorRepairs() {
 
             <FAQSection items={faqs} />
 
+            <InternalLinks type="services" current="/services/subfloor-repairs" />
             <InternalLinks type="locations" />
 
             <SEOCTA

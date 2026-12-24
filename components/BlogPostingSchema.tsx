@@ -7,12 +7,14 @@ export default function BlogPostingSchema({
     description,
     author,
     datePublished,
+    dateModified,
 }: {
     slug: string;
     title: string;
     description: string;
     author: string;
     datePublished: string;
+    dateModified?: string;
 }) {
     const url = `${BASE_URL}/blog/${slug}`;
 
@@ -24,7 +26,7 @@ export default function BlogPostingSchema({
         url,
         mainEntityOfPage: { "@type": "WebPage", "@id": url },
         datePublished,
-        dateModified: datePublished,
+        dateModified: dateModified ?? datePublished,
         author: {
             "@type": "Person",
             name: author,

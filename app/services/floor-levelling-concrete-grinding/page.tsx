@@ -471,6 +471,7 @@ export default function FloorLevellingConcreteGrindingPage() {
 
       <FAQSection items={faqs} />
 
+      <InternalLinks type="services" current="/services/floor-levelling-concrete-grinding" />
       <InternalLinks type="locations" />
 
       <SEOCTA

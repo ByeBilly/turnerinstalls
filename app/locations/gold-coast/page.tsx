@@ -92,6 +92,7 @@ export default function GoldCoast() {
                 { name: "Broadbeach", href: "/locations/gold-coast/broadbeach/floor-preparation" },
                 { name: "Carrara", href: "/locations/gold-coast/carrara/floor-preparation" },
                 { name: "Burleigh Heads", href: "/locations/gold-coast/burleigh-heads/floor-preparation" },
+                { name: "Burleigh Heads flooring", label: "Burleigh Heads flooring and levelling", href: "/locations/gold-coast/burleigh-heads" },
             ]}
             gallery={[
                 { src: "/images/Showroom-Carrara-Gold-Coast.jpeg", alt: "Flooring showroom job in Carrara, Gold Coast" },

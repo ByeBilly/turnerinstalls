@@ -130,6 +130,7 @@ export default function AdhesiveRemoval() {
 
             <FAQSection items={faqs} />
 
+            <InternalLinks type="services" current="/services/adhesive-removal" />
             <InternalLinks type="locations" />
 
             <SEOCTA

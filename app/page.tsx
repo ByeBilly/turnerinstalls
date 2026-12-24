@@ -37,6 +37,17 @@ const startToFinishLogistics = [
   }
 ];
 
+const prepServices = [
+  { name: "Floor preparation", href: "/services/floor-preparation" },
+  { name: "Floor levelling", href: "/services/floor-levelling" },
+  { name: "Concrete grinding", href: "/services/concrete-grinding" },
+  { name: "Subfloor repairs", href: "/services/subfloor-repairs" },
+  { name: "Moisture barriers", href: "/services/moisture-barriers" },
+  { name: "Adhesive removal", href: "/services/adhesive-removal" },
+  { name: "Epoxy removal", href: "/services/epoxy-removal" },
+  { name: "Industrial surface prep", href: "/services/industrial-surface-prep" },
+];
+
 export default function Home() {
   return (
     <>
@@ -327,7 +338,7 @@ export default function Home() {
 
           <div className="grid md:grid-cols-3 gap-8">
             {/* Card 1 */}
-            <Link href="/services/floor-preparation" className="group bg-white rounded-lg overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 flex flex-col h-full">
+            <Link href="/residential" className="group bg-white rounded-lg overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 flex flex-col h-full">
               <div className="relative h-64 overflow-hidden">
                 <Image
                   src={siteImages.home.services.residential.src}
@@ -369,7 +380,7 @@ export default function Home() {
             </Link>
 
             {/* Card 3 */}
-            <Link href="/services/floor-preparation" className="group bg-white rounded-lg overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 flex flex-col h-full">
+            <Link href="/services/floor-levelling-concrete-grinding" className="group bg-white rounded-lg overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 flex flex-col h-full">
               <div className="relative h-64 overflow-hidden">
                 <Image
                   src={siteImages.home.services.prep.src}
@@ -388,6 +399,19 @@ export default function Home() {
                 </div>
               </div>
             </Link>
+          </div>
+
+          <div className="mt-12">
+            <h3 className="text-xl font-black text-slate-900 mb-4">Floor preparation services</h3>
+            <ul className="flex flex-wrap gap-3">
+              {prepServices.map((service) => (
+                <li key={service.href}>
+                  <Link href={service.href} className="inline-flex min-h-11 items-center rounded-full border border-slate-300 bg-white px-5 py-2 text-sm font-bold text-slate-900 hover:border-slate-900 transition-colors">
+                    {service.name}
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
       </section >

@@ -151,6 +151,7 @@ export default function ConcreteGrinding() {
 
             <FAQSection items={faqs} />
 
+            <InternalLinks type="services" current="/services/concrete-grinding" />
             <InternalLinks type="locations" />
 
             <SEOCTA

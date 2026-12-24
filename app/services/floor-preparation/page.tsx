@@ -19,7 +19,7 @@ const ogDescription = "Floor preparation in Brisbane before new flooring: old fl
 
 export const metadata: Metadata = buildPageMetadata({
     title: "Floor Preparation Brisbane: Levelling, Grinding & Uplift",
-    description: "Floor preparation in Brisbane before new flooring: uplift, adhesive removal, concrete grinding and self-levelling, then the same crew installs the floor. Free quote.",
+    description: "Floor preparation in Brisbane before new floors: uplift, adhesive removal, concrete grinding and self-levelling, then the same crew lays the floor. Free quote.",
     path: "/services/floor-preparation",
     ogTitle,
     ogSubtitle: ogDescription,
@@ -390,6 +390,7 @@ export default function FloorPreparation() {
 
             <FAQSection items={faqs} />
 
+            <InternalLinks type="services" current="/services/floor-preparation" />
             <InternalLinks type="locations" />
 
             <SEOCTA

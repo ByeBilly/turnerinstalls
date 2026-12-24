@@ -10,7 +10,7 @@ import { safeJsonLd } from "@/lib/seo";
 import { buildServiceSchema } from "@/lib/business";
 
 type Faq = { question: string; answer: string };
-type AreaLink = { name: string; href?: string };
+type AreaLink = { name: string; label?: string; href?: string };
 
 /**
  * Floor-prep landing page for a region outside Brisbane (Gold Coast,
@@ -102,7 +102,7 @@ export default function RegionPrepPage({
                                     href={area.href}
                                     className="rounded-full border border-yellow-400 bg-yellow-50 px-4 py-2 text-sm font-bold text-slate-900 hover:bg-yellow-100"
                                 >
-                                    Floor preparation {area.name}
+                                    {area.label ?? `Floor preparation ${area.name}`}
                                 </Link>
                             ) : (
                                 <span key={area.name} className="rounded-full border border-slate-200 px-4 py-2 text-sm font-bold text-slate-600">

@@ -134,6 +134,7 @@ export default function MoistureBarriers() {
 
             <FAQSection items={faqs} />
 
+            <InternalLinks type="services" current="/services/moisture-barriers" />
             <InternalLinks type="locations" />
 
             <SEOCTA

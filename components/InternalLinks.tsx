@@ -2,13 +2,16 @@ import Link from "next/link";
 
 interface InternalLinksProps {
     type: "services" | "locations";
+    /** Path of the page showing the list, so it does not link to itself. */
+    current?: string;
 }
 
-export default function InternalLinks({ type }: InternalLinksProps) {
+export default function InternalLinks({ type, current }: InternalLinksProps) {
     const services = [
         { name: "Floor Preparation", link: "/services/floor-preparation" },
         { name: "Concrete Grinding", link: "/services/concrete-grinding" },
         { name: "Floor Levelling", link: "/services/floor-levelling" },
+        { name: "Levelling & Grinding", link: "/services/floor-levelling-concrete-grinding" },
         { name: "Moisture Barriers", link: "/services/moisture-barriers" },
         { name: "Subfloor Repairs", link: "/services/subfloor-repairs" },
         { name: "Adhesive Removal", link: "/services/adhesive-removal" },
@@ -25,7 +28,7 @@ export default function InternalLinks({ type }: InternalLinksProps) {
         { name: "Gympie", link: "/locations/gympie" }
     ];
 
-    const items = type === "services" ? services : locations;
+    const items = (type === "services" ? services : locations).filter((item) => item.link !== current);
     const title = type === "services" ? "Other Services We Offer" : "Locations We Serve";
 
     return (

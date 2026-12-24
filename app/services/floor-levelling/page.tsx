@@ -154,6 +154,7 @@ export default function FloorLevelling() {
 
             <FAQSection items={faqs} />
 
+            <InternalLinks type="services" current="/services/floor-levelling" />
             <InternalLinks type="locations" />
 
             <SEOCTA

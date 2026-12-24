@@ -124,7 +124,7 @@ export default function HeroForm({ location }: { location?: string }) {
         return (
             <div className="bg-white p-8 rounded-xl shadow-2xl border-t-4 border-yellow-400 max-w-sm ml-auto h-full flex flex-col justify-center items-center text-center">
                 <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mb-4 text-green-600 text-3xl">✓</div>
-                <h3 className="text-2xl font-black text-slate-900 mb-2">Received!</h3>
+                <h2 className="text-2xl font-black text-slate-900 mb-2">Received!</h2>
                 <p className="text-slate-600">Liam will be in touch shortly.</p>
             </div>
         );
@@ -132,7 +132,7 @@ export default function HeroForm({ location }: { location?: string }) {
 
     return (
         <div className="bg-white p-8 rounded-xl shadow-2xl border-t-4 border-yellow-400 max-w-sm ml-auto">
-            <h3 className="text-2xl font-black text-slate-900 mb-2 uppercase">Fast Quote</h3>
+            <h2 className="text-2xl font-black text-slate-900 mb-2 uppercase">Fast Quote</h2>
             <p className="text-slate-500 text-sm mb-6">Enter your details and Liam will call you back as soon as he can.</p>
 
             <form className="space-y-4" onSubmit={handleSubmit}>
@@ -158,7 +158,7 @@ export default function HeroForm({ location }: { location?: string }) {
                     <label className="block text-xs font-bold text-slate-700 uppercase mb-1">Name</label>
                     <input
                         type="text"
-                        name="name"
+                        name="name" aria-label="Your name"
                         value={formData.name}
                         onChange={handleChange}
                         required
@@ -172,7 +172,7 @@ export default function HeroForm({ location }: { location?: string }) {
                         <label className="block text-xs font-bold text-slate-700 uppercase mb-1">Phone</label>
                         <input
                             type="tel"
-                            name="phone"
+                            name="phone" aria-label="Phone number"
                             value={formData.phone}
                             onChange={handleChange}
                             className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-sm focus:border-yellow-400 focus:ring-1 focus:ring-yellow-400 outline-none transition-all text-slate-900"
@@ -183,7 +183,7 @@ export default function HeroForm({ location }: { location?: string }) {
                         <label className="block text-xs font-bold text-slate-700 uppercase mb-1">Email <span className="text-slate-400 font-normal lowercase">(optional)</span></label>
                         <input
                             type="email"
-                            name="email"
+                            name="email" aria-label="Email address"
                             value={formData.email}
                             onChange={handleChange}
                             className="w-full bg-slate-50 border border-slate-200 rounded p-3 text-sm focus:border-yellow-400 focus:ring-1 focus:ring-yellow-400 outline-none transition-all text-slate-900"

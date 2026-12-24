@@ -9,6 +9,8 @@ export interface BlogPost {
     excerpt: string;
     content: string;
     publishedAt: string;
+    /** Set when the post's text changes after publishing. */
+    updatedAt?: string;
     author: string;
     category: string;
     metaDescription: string;
@@ -86,6 +88,7 @@ Send us a few photos of the floor as it is now, and tell us what you plan to lay
         excerpt: "When hybrid planks can go straight over existing tiles, when the tiles have to come up, and what prep makes either option last.",
         metaDescription: "Can you lay hybrid flooring over tiles? When it works, when tiles must come up, and the grinding and levelling prep Brisbane floors usually need first.",
         publishedAt: "2026-10-21",
+        updatedAt: "2026-12-07",
         author: "Liam Turner",
         category: "Guides",
         relatedSuburbs: ["springwood", "shailer-park", "carina", "manly"],

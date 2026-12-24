@@ -64,6 +64,7 @@ export default async function BlogPostPage({
                 description={post.metaDescription}
                 author={post.author}
                 datePublished={post.publishedAt}
+                dateModified={post.updatedAt}
             />
             <Breadcrumbs items={[
                 { name: "Home", url: "/" },

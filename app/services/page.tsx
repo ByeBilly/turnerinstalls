@@ -109,7 +109,7 @@ export default function ServicesIndex() {
                                 <div className="text-4xl mb-6 bg-black w-16 h-16 flex items-center justify-center rounded-lg border border-white/5 group-hover:bg-yellow-500 group-hover:text-black transition-colors">
                                     {service.icon}
                                 </div>
-                                <h3 className="text-2xl font-bold mb-3 group-hover:text-yellow-400 transition-colors">{service.title}</h3>
+                                <h2 className="text-2xl font-bold mb-3 group-hover:text-yellow-400 transition-colors">{service.title}</h2>
                                 <p className="text-gray-400 mb-6">{service.description}</p>
                                 <span className="text-yellow-500 text-sm font-bold uppercase tracking-wider group-hover:text-white transition-colors">
                                     View Service →

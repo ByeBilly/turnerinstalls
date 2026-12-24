@@ -116,6 +116,7 @@ export default function IndustrialPrep() {
 
             <FAQSection items={faqs} />
 
+            <InternalLinks type="services" current="/services/industrial-surface-prep" />
             <InternalLinks type="locations" />
 
             <SEOCTA
