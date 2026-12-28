@@ -54,7 +54,14 @@ export default async function BlogPostPage({
         .map((s) => flooringInstallationSuburbs.find((sub) => sub.slug === s))
         .filter(Boolean);
 
-    const otherPosts = blogPosts.filter((p) => p.slug !== slug).slice(0, 3);
+    // Three lead guides on every post, then three more that rotate from post to
+    // post, so every guide is linked from other guides and not only from /blog.
+    const leadPosts = blogPosts.filter((p) => p.slug !== slug).slice(0, 3);
+    const start = blogPosts.findIndex((p) => p.slug === slug) + 1;
+    const rotatingPosts = [...blogPosts.slice(start), ...blogPosts.slice(0, start)]
+        .filter((p) => p.slug !== slug && !leadPosts.includes(p))
+        .slice(0, 3);
+    const otherPosts = [...leadPosts, ...rotatingPosts];
 
     return (
         <>

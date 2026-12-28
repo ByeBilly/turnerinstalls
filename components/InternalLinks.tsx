@@ -22,6 +22,7 @@ export default function InternalLinks({ type, current }: InternalLinksProps) {
     const locations = [
         { name: "Service Areas", link: "/service-areas" },
         { name: "Brisbane", link: "/locations/brisbane" },
+        { name: "Ipswich", link: "/locations/ipswich" },
         { name: "Gold Coast", link: "/locations/gold-coast" },
         { name: "Sunshine Coast", link: "/locations/sunshine-coast" },
         { name: "Toowoomba", link: "/locations/toowoomba" },

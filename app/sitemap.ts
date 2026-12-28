@@ -3,12 +3,14 @@ import { floorPreparationSuburbs, suburbs } from '@/data/suburbs';
 import { flooringInstallationSuburbs } from '@/data/flooringInstallationSuburbs';
 import { blogPosts } from '@/data/blogPosts';
 import { BASE_URL } from '@/lib/business';
+import { getSuburbLocalLinks } from '@/lib/suburbLocalLinks';
 
 // Dates the page copy or in-page links really changed. Update the matching
 // entry in every publish that edits a page; never stamp the build time, and
 // never bump pages that did not change, or Google stops trusting lastmod.
 const CONTENT_LAST_UPDATED = new Date('2026-10-13'); // pages with no entry below
 const INSTALL_SUBURBS_UPDATED = new Date('2026-12-07');
+const INSTALL_SUBURBS_LOCAL_LINKS_ADDED = new Date('2026-12-28'); // only suburbs that show them
 const FLOOR_PREP_SUBURBS_UPDATED = new Date('2026-10-21');
 const PAGE_UPDATED: Record<string, string> = {
     '': '2026-12-24',
@@ -71,7 +73,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // 2. Flooring Installation suburb pages (Oxley catchment)
     const flooringInstallationPages = flooringInstallationSuburbs.map((suburb) => ({
         url: `${baseUrl}/flooring-installation/${suburb.slug}`,
-        lastModified: INSTALL_SUBURBS_UPDATED,
+        lastModified: getSuburbLocalLinks(suburb.slug).length > 0
+            ? INSTALL_SUBURBS_LOCAL_LINKS_ADDED
+            : INSTALL_SUBURBS_UPDATED,
         changeFrequency: 'weekly' as const,
         priority: 0.9,
     }));

@@ -14,6 +14,7 @@ import FAQSection from "@/components/FAQSection";
 import RecentJobs from "@/components/RecentJobs";
 import FloorPrepUpliftModule from "@/components/FloorPrepUpliftModule";
 import SuburbLogisticsProof from "@/components/SuburbLogisticsProof";
+import { getSuburbLocalLinks } from "@/lib/suburbLocalLinks";
 import type { Metadata } from "next";
 import { agencyTitleSuburbs, suburbMetaDescriptions } from "@/data/suburbMetaOverrides";
 import { buildServiceSchema } from "@/lib/business";
@@ -134,6 +135,7 @@ export default async function FlooringInstallationSuburbPage({
     const nearbyLinks = data.nearbySuburbs
         .map((slug) => flooringInstallationSuburbs.find((s) => s.slug === slug))
         .filter(Boolean);
+    const localLinks = getSuburbLocalLinks(data.slug);
     const serviceDescription = `Flooring installation in ${data.name} with floor preparation, old floor uplift, adhesive removal, rubbish removal, levelling and clean subfloor handover.`;
     const useRecentJobImages = data.slug !== "spring-hill";
     const recentJobImages = (useRecentJobImages ? (data.recentJobs ?? []) : [])
@@ -268,6 +270,28 @@ export default async function FlooringInstallationSuburbPage({
                                 ) : null
                             )}
                         </div>
+                    </div>
+                </section>
+            )}
+
+            {localLinks.length > 0 && (
+                <section className="py-12 bg-white border-t border-slate-200">
+                    <div className="max-w-4xl mx-auto px-5">
+                        <h2 className="text-2xl font-bold text-slate-900 mb-6">
+                            Local Pages and Guides for {data.name}
+                        </h2>
+                        <ul className="space-y-3">
+                            {localLinks.map((link) => (
+                                <li key={link.href}>
+                                    <Link
+                                        href={link.href}
+                                        className="text-slate-900 font-medium underline decoration-yellow-400 decoration-2 underline-offset-4 hover:text-yellow-700"
+                                    >
+                                        {link.label}
+                                    </Link>
+                                </li>
+                            ))}
+                        </ul>
                     </div>
                 </section>
             )}
